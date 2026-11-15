@@ -222,7 +222,7 @@ My teammates contributed chassis assembly, circuit and wiring design, resistor s
 
 ## Team Repository
 
-## Source Code
+### Source Code
 
 [View the Arduino source code](./mbot-navigation-code)
 
