@@ -222,7 +222,9 @@ My teammates contributed chassis assembly, circuit and wiring design, resistor s
 
 ## Team Repository
 
-[View the team project repository](https://github.com/Vannsarsxh/CG1111A_PROJECT)
+## Source Code
+
+[View the Arduino source code](./mbot-navigation-code)
 
 This page documents a group coursework project and identifies my individual contributions.
 
